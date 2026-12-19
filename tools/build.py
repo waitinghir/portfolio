@@ -163,6 +163,14 @@ def cases_list(d, skip=None):
     return ''.join(out)
 
 
+def cases_rows(d):
+    out = []
+    for aid in CASES:
+        a = site['articles'][aid]
+        out.append(f'<a href="{rel(d, page_dir(aid))}"><span><span class="v">{esc(a["category"].split("—", 1)[-1].strip())}</span><span class="t">{bi(a["title"])}</span></span><span class="go" aria-hidden="true">→</span></a>')
+    return ''.join(out)
+
+
 def build_home():
     d = ''
     cards = {c['id']: c for c in site['cards']}
@@ -196,14 +204,14 @@ def build_home():
       <div class="arts">{arts_list(d)}</div></div>
   </article>
 </div></section>
-<section class="sec" id="cases">{vlab("事例", "CASES")}<div>
-  <h2 class="h2">{T("Product cases", "產品案例")}</h2>
-  <p class="lead">{T("How I take apart a product problem I was handed, with no internal data. The reasoning, not results.", "沒有內部數據時，我怎麼拆解一個產品問題。重點是推理，不是成果。")}</p>
-  <div class="cases">{cases_list(d)}</div>
-</div></section>
 <section class="sec">{vlab("記録", "NOTES")}<div>
   <h2 class="h2">{T("More projects", "其他專案")}</h2>
   <div class="deck">{"".join(deck)}</div>
+</div></section>
+<section class="sec" id="cases">{vlab("事例", "CASES")}<div>
+  <h2 class="h2">{T("Product cases", "產品案例")}</h2>
+  <p class="lead">{T("How I take apart a product problem I was handed, with no internal data. The reasoning, not results.", "沒有內部數據時，我怎麼拆解一個產品問題。重點是推理，不是成果。")}</p>
+  <div class="arts">{cases_rows(d)}</div>
 </div></section>
 <section class="sec" id="about">{vlab("略歴", "ABOUT")}<div class="about">
   <div class="txt"><h2 class="h2">{T("About", "關於我")}</h2><div class="lang-en">{site["about"]["en"]}</div><div class="lang-zh">{site["about"]["zh"]}</div></div>
