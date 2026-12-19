@@ -1,0 +1,52 @@
+<span class="lang-en">
+<p class="note"><em>A product case, not a shipped project. I worked from public information and my own walkthroughs of the checkout, with no internal data, so this is about the reasoning, not results.</em></p>
+<h2>The question</h2>
+<p>A buy-now-pay-later service in an Asian market with high credit card penetration wanted more shoppers to choose it at checkout. On paper it should already win: approval is easy, sign-up asks for far less than a card does, and installments are cheap. Its weak spots are rewards and acceptance, where credit cards and payment apps are stronger.</p>
+<p>So the real question is: if it is easy, fast and free, why do people still pick something else? The tempting answer is to start adding features. I wanted to find out first where people stop.</p>
+<h2>Three different reasons to say no</h2>
+<p>"Didn't use it" is one number, but it hides three different people, and each one needs the opposite fix.</p>
+<div class="fig"><ol class="flow">
+<li><b>They don't know it</b><span>What is this? How is it different from paying by card?</span></li>
+<li><b>They don't trust it yet</b><span>Is it safe? It feels too good to be true.</span></li>
+<li><b>They don't want it</b><span>I don't need it. I'm used to my card.</span></li>
+</ol><p class="cap">The first person needs explaining, the second needs reassurance, the third needs a better reason. To learn which group is biggest, I would combine user interviews with the checkout funnel data, before choosing what to build.</p></div>
+<h2>Shorter can feel riskier</h2>
+<p>Walking through the checkout made one thing stand out. Paying by card asks for at least four fields people know by heart. This service asks for two simple fields, and neither looks like payment details. Less friction is usually good, but here it can backfire. A payment step that asks for almost nothing does not look like the payment steps people have learned to trust, so "is this real?" is a reasonable reaction.</p>
+<div class="fig"><div class="cmp">
+<div class="mock"><small>The checkout people know</small><i>Card brand</i><i>Card number</i><i>Security code</i><i>Expiry date</i><em>Pay</em></div>
+<div class="mock"><small>The new one</small><i>Simple field</i><i>Simple field</i><em>Next</em></div>
+</div><p class="cap">Neutral wireframe. Fewer fields removed friction, but also removed the cues people use to judge that a payment is safe.</p></div>
+<p>That points to fixes that add confidence rather than remove steps: make it visible that an order can still be cancelled for a while, the way booking and delivery apps do; test reassuring copy, its wording, position and layout; and offer help right on the checkout page for anyone with a doubt.</p>
+<p>For people who don't know the service, the message should fit the moment. On a limited or expensive item, lead with the monthly amount. On an everyday item, lead with speed.</p>
+<p>For people who don't want it, explaining harder won't help. They need more value: a side-by-side comparison with a card (one click, no extra fee), a clear view of how to raise their spending limit, or a way to collect items from several shops and pay once, since a bigger basket makes cheap installments matter more.</p>
+<h2>Cheap tests first, big bets researched</h2>
+<p>I scored the ideas on reach, impact, confidence and effort. The copy changes and the cancellation message were cheap and reversible, so they come first and get iterated. The multi-shop basket and the limit-progress screen could have the biggest impact but need real engineering, so they start as interviews and concept tests, not code.</p>
+<h2>The principle</h2>
+<p>When a number is low, split it by why before you build anything. "Not choosing us" can hide three problems, and the fix for one does nothing for the others. Which one is biggest decides the plan: if it's trust, ship the cancellation message first; if it's "don't want", copy won't move it, so the effort goes into researching the bigger bets.</p>
+</span>
+<span class="lang-zh">
+<p class="note"><em>這是一個產品案例，不是上線的專案。我只用公開資訊和自己實際走過的結帳流程，沒有內部數據，所以重點是推理過程，不是成果。</em></p>
+<h2>問題</h2>
+<p>一個信用卡滲透率高的亞洲市場裡，有個先買後付服務，想讓更多人在結帳時選它。紙面上它應該已經贏了：審核容易，註冊要填的比刷卡少很多，分期成本也低。它弱的是回饋和通路，這兩點信用卡和支付 App 比較強。</p>
+<p>所以真正的問題是：既然簡單、快、又免費，為什麼大家還是選別的？最直覺的答案是開始加功能。我想先找出用戶在哪裡停下來。</p>
+<h2>三種說「不」的理由</h2>
+<p>「沒有使用」是一個數字，但背後是三種不同的人，而且每一種需要的解法剛好相反。</p>
+<div class="fig"><ol class="flow">
+<li><b>不認識它</b><span>這是什麼？跟刷卡有什麼不同？</span></li>
+<li><b>還不信任它</b><span>安全嗎？好到不像真的。</span></li>
+<li><b>不想用它</b><span>我不需要，刷卡習慣了。</span></li>
+</ol><p class="cap">第一種人需要說明，第二種需要安心，第三種需要更好的理由。哪一群最多，我會用用戶訪談加上結帳漏斗數據來判斷，再決定要做什麼。</p></div>
+<h2>流程更短，反而更可疑</h2>
+<p>實際走一遍結帳，有一件事很明顯。刷卡至少要填四個大家熟悉的欄位，這個服務只要兩個簡單的欄位，而且看起來都不像付款資料。少一點摩擦通常是好事，但在這裡可能適得其反。一個幾乎什麼都不問的付款步驟，不像大家學會信任的付款步驟，會懷疑「這是真的嗎？」很合理。</p>
+<div class="fig"><div class="cmp">
+<div class="mock"><small>大家熟悉的結帳</small><i>卡別</i><i>卡號</i><i>安全碼</i><i>有效期限</i><em>付款</em></div>
+<div class="mock"><small>新的結帳</small><i>簡單欄位</i><i>簡單欄位</i><em>下一步</em></div>
+</div><p class="cap">中性線框圖。欄位變少，摩擦少了，但也少了大家用來判斷「這筆付款安全」的線索。</p></div>
+<p>所以該做的是增加信心，而不是再減步驟：像訂房和外送 App 一樣，讓人看到訂單在一段時間內還能取消；測試讓人安心的文案，包括用字、位置和版面；在結帳頁直接提供即時協助，讓有疑問的人當場問。</p>
+<p>對不認識它的人，訊息要配合情境。限量或高價商品，先講每月要付多少；日常商品，先講快。</p>
+<p>對不想用它的人，解釋得再用力也沒用，他們需要更多價值：跟信用卡並排比較（一鍵完成、沒有額外費用）、清楚告訴他們怎麼提高額度，或是讓人把好幾家商店的商品放在一起、一次付清，因為金額越大，低成本分期越有感。</p>
+<h2>便宜的先測，大的先研究</h2>
+<p>我用觸及、影響、信心和成本替這些點子打分。改文案和取消提示便宜又可以隨時改回來，所以先做、邊做邊迭代。跨商店合併結帳和額度進度畫面影響可能最大，但需要真正的工程投入，所以先用訪談和概念測試驗證，而不是直接寫程式。</p>
+<h2>原則</h2>
+<p>數字偏低的時候，先依「為什麼」拆開，再決定做什麼。「不選我們」背後可能是三個問題，解決其中一個的方法，對另外兩個完全沒用。哪一個最大，決定了計畫：如果是不信任，先做取消機制；如果是不想用，改文案沒有用，資源就該放在研究那幾個大賭注。</p>
+</span>
