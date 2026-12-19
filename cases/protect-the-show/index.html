@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An Ad Tier Whose First Job Is Not Ads — Tim Ho</title>
+<meta name="description" content="Launching a free, ad-supported tier in a new market: what the MVP must prove, what it must not break, and how to measure it without inventing targets.">
+<meta property="og:title" content="An Ad Tier Whose First Job Is Not Ads — Tim Ho">
+<meta property="og:description" content="Launching a free, ad-supported tier in a new market: what the MVP must prove, what it must not break, and how to measure it without inventing targets.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://waitinghir.github.io/portfolio/cases/protect-the-show/">
+<meta property="og:site_name" content="Tim Ho">
+<meta property="og:image" content="https://waitinghir.github.io/portfolio/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tim Ho: Product and growth, built with AI.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&family=Shippori+Mincho+B1:wght@700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js"></script>
+</head>
+<body>
+<div class="w">
+<header class="top">
+  <a class="seal" href="../../" aria-label="Home">ティ<br>ム</a>
+  <a class="brand" href="../../">Tim<b>.</b></a>
+  <a class="n" href="../../#work"><span class="lang-en">Work</span><span class="lang-zh">作品</span></a>
+  <a class="n" href="../../#cases"><span class="lang-en">Cases</span><span class="lang-zh">案例</span></a>
+  <a class="n" href="../../#about"><span class="lang-en">About</span><span class="lang-zh">關於</span></a>
+  <button class="lang" id="lang-toggle" type="button"><span class="lang-en">中文</span><span class="lang-zh">EN</span></button>
+</header>
+<nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../"><span class="lang-en">Home</span><span class="lang-zh">首頁</span></a></li><li><span aria-current="page"><span class="lang-en">An Ad Tier Whose First Job Is Not Ads</span><span class="lang-zh">廣告方案的第一個任務，不是廣告收入</span></span></li></ol></nav>
+<div class="art"><div class="vlab" aria-hidden="true">事例<small>CASE</small></div><article>
+  <div class="ahead"><div class="meta"><span class="ver">Streaming · Ad-supported MVP</span><span><span class="lang-en">4 min read</span><span class="lang-zh">閱讀 4 分鐘</span></span></div><h1 class="disp"><span class="lang-en">An Ad Tier Whose First Job Is Not Ads</span><span class="lang-zh">廣告方案的第一個任務，不是廣告收入</span></h1></div>
+  <div class="article-body">
+<span class="lang-en">
+<p class="note"><em>A product case, not a shipped project. I worked from public information, with no internal data, so this is about the reasoning, not results.</em></p>
+<h2>The question</h2>
+<p>A subscription streaming service planned to add a free, ad-supported tier in Singapore. It had two goals: a new source of revenue from ads, and a new way in for customers, from free viewer to registered member to subscriber.</p>
+<p>The easy mistake is to treat launch day as a revenue target. My framing was different: the first version's job is not to maximize ad revenue on day one. Its job is to prove that the whole loop works in this market without hurting the viewing experience.</p>
+<div class="fig"><ol class="flow">
+<li><b>Find free titles</b><span>A clear free section</span></li>
+<li><b>Watch one ad</b><span>Before the title starts</span></li>
+<li><b>Register</b><span>Prompted after watching</span></li>
+<li><b>Subscribe</b><span>"Upgrade to remove ads"</span></li>
+</ol><p class="cap">The loop the first version has to prove, end to end.</p></div>
+<h2>What goes in, and what waits</h2>
+<p>Everything in the first version serves the loop or protects the viewer:</p>
+<ul>
+<li><strong>One ad per title, before it starts.</strong> 15 to 30 seconds, not skippable. No ads in the middle yet.</li>
+<li><strong>A curated part of the catalog,</strong> chosen by whether the rights allow ads, whether the audience is clear, and whether it suits the market.</li>
+<li><strong>Web and mobile only,</strong> with ads inserted by the player, which is faster to ship.</li>
+<li><strong>An "upgrade to remove ads" button during the ad.</strong> Closing it lets the ad continue; subscribing removes ads immediately.</li>
+<li><strong>A fallback:</strong> if an ad fails or times out, play the title. Nobody gets stuck on a broken ad.</li>
+</ul>
+<p>Mid-roll ads, TV apps, server-side ad insertion and programmatic sales all come later. Mid-roll in particular waits until long titles can place breaks at natural pauses instead of tense scenes.</p>
+<p>One later idea is to time the ad by intent. Someone who searched for a title and clicked it will sit through an ad. Someone just browsing should see the content first, with the ad delayed.</p>
+<h2>How to know it worked</h2>
+<div class="fig"><div class="tiers">
+<div class="tier star"><small>North star</small><b>Non-subscribers watching free titles</b><span>It leads both ad inventory and the size of the funnel.</span></div>
+<div class="tier"><small>Revenue</small><b>Is the ad money new?</b><span>Ad revenue, fill rate, eCPM, hours of ads watched</span></div>
+<div class="tier"><small>Funnel</small><b>Does free bring customers?</b><span>Viewer to member, viewer to subscriber, return on day 1, 7 and 30</span></div>
+<div class="tier guard"><small>Guardrails</small><b>Are we hurting the product?</b><span>Playback errors, buffering, drop-off after the ad, subscriber churn</span></div>
+</div><p class="cap">No targets in this plan: without data from the market, any number would be invented. The first weeks set the baselines.</p></div>
+<h2>When ads break</h2>
+<p>The rule I'd give the team on day one: stable playback comes before ad impressions.</p>
+<p>When something goes wrong, first judge how bad it is. All platforms or one? All ads or one campaign? Only ads, or the titles too? Then stop the bleeding: pause the campaign, turn off the free tier on the affected platform, or play without ads. Fix in this order:</p>
+<ol>
+<li>Crashes, or titles that won't play</li>
+<li>Viewers stuck while an ad loads</li>
+<li>Heavy buffering and drop-off</li>
+<li>Ads failing at scale</li>
+<li>A single campaign or creative</li>
+<li>Report discrepancies</li>
+</ol>
+<p>Revenue problems are real, but a viewer who can't watch is worse.</p>
+<h2>The principle</h2>
+<p>An MVP is defined by what it must prove and what it must not break. Agree on both with every team before building, especially when the teams sit in different countries.</p>
+</span>
+<span class="lang-zh">
+<p class="note"><em>這是一個產品案例，不是上線的專案。我只用公開資訊，沒有內部數據，所以重點是推理過程，不是成果。</em></p>
+<h2>問題</h2>
+<p>一個訂閱制串流服務，計畫在新加坡推出免費、含廣告的方案。目標有兩個：用廣告建立新的營收來源，以及建立新的獲客管道，從免費觀眾到註冊會員，再到訂閱用戶。</p>
+<p>最容易犯的錯，是把上線當成營收目標。我的框架不一樣：第一版的任務不是在第一天把廣告收入做到最大，而是在不傷害觀影體驗的前提下，證明整個循環在這個市場跑得通。</p>
+<div class="fig"><ol class="flow">
+<li><b>找到免費內容</b><span>清楚的免費專區</span></li>
+<li><b>看一則廣告</b><span>在影片開始前</span></li>
+<li><b>註冊</b><span>看完後引導</span></li>
+<li><b>訂閱</b><span>「升級去廣告」</span></li>
+</ol><p class="cap">第一版要從頭到尾證明的循環。</p></div>
+<h2>要做什麼，先不做什麼</h2>
+<p>第一版的每一項，不是為了這個循環，就是為了保護觀眾：</p>
+<ul>
+<li><strong>每部影片一則廣告，放在開頭。</strong>15 到 30 秒，不能跳過。中間先不插廣告。</li>
+<li><strong>精選部分片庫，</strong>依版權是否允許廣告、受眾是否明確、是否適合當地市場來挑。</li>
+<li><strong>只做網頁和手機，</strong>由播放器插入廣告，上線比較快。</li>
+<li><strong>廣告播放時顯示「升級去廣告」。</strong>關掉就繼續播廣告；完成訂閱就立刻沒有廣告。</li>
+<li><strong>備援機制：</strong>廣告失敗或逾時，就直接播影片，不讓任何人卡在壞掉的廣告上。</li>
+</ul>
+<p>片中廣告、電視 App、伺服器端插入廣告和程式化廣告，都放到之後。片中廣告尤其要等到長片能把廣告放在自然的段落之間，而不是插在高張力的場景。</p>
+<p>之後有一個點子是依意圖決定廣告時機。搜尋後點進影片的人，願意先看廣告；只是隨便逛逛的人，應該先看到內容，廣告延後。</p>
+<h2>怎麼知道成功了</h2>
+<div class="fig"><div class="tiers">
+<div class="tier star"><small>北極星指標</small><b>觀看免費內容的非訂閱用戶數</b><span>它同時領先廣告庫存和漏斗的量體。</span></div>
+<div class="tier"><small>營收</small><b>廣告收入是新增的嗎？</b><span>廣告營收、填充率、eCPM、廣告觀看時數</span></div>
+<div class="tier"><small>漏斗</small><b>免費能帶來用戶嗎？</b><span>觀眾到會員、觀眾到訂閱、第 1、7、30 天回訪</span></div>
+<div class="tier guard"><small>護欄指標</small><b>有沒有傷到產品？</b><span>播放錯誤、緩衝、看完廣告後流失、訂閱用戶流失率</span></div>
+</div><p class="cap">這份計畫不設目標值：沒有當地市場的數據，任何數字都是編的。前幾週先建立基準線。</p></div>
+<h2>廣告出問題的時候</h2>
+<p>我第一天就會跟團隊講清楚的規則：播放穩定優先於廣告曝光。</p>
+<p>出問題時，先判斷嚴重程度：全平台還是單一平台？全部廣告還是單一活動？只壞廣告，還是影片也播不了？接著止血：暫停活動、關閉受影響平台的免費方案，或改成無廣告播放。修復順序是：</p>
+<ol>
+<li>當機，或影片無法播放</li>
+<li>觀眾卡在廣告載入</li>
+<li>大量緩衝和棄看</li>
+<li>大規模廣告失敗</li>
+<li>單一活動或素材的問題</li>
+<li>報表數字落差</li>
+</ol>
+<p>營收的問題是真的，但觀眾看不了影片更嚴重。</p>
+<h2>原則</h2>
+<p>一個 MVP 由兩件事定義：它必須證明什麼，以及它不能弄壞什麼。開工前就要和每個團隊對齊這兩件事，尤其是團隊在不同國家的時候。</p>
+</span>
+
+  </div>
+  <section class="more-cases"><h2 class="h2"><span class="lang-en">Other product cases</span><span class="lang-zh">其他產品案例</span></h2><div class="cases"><a class="case" href="../find-where-users-stop/"><span class="k">Fintech · Checkout</span><b><span class="lang-en">Before Adding Features, Find Where Users Stop</span><span class="lang-zh">加功能之前，先找出用戶卡在哪裡</span></b><span class="d"><span class="lang-en">A pay-later service that is easy, fast and free, yet shoppers still pick something else. &quot;Not choosing us&quot; turned out to be three problems that need opposite fixes.</span><span class="lang-zh">一個簡單、快速又免費的先買後付服務，為什麼結帳時大家還是選別的？「不選我們」其實是三個問題，需要三種相反的解法。</span></span><span class="cta"><span class="lang-en">Read</span><span class="lang-zh">閱讀</span> →</span></a><a class="case" href="../worth-it-for-users/"><span class="k">Fintech · Identity verification</span><b><span class="lang-en">Users Won&#x27;t Verify Just Because You Need Them To</span><span class="lang-zh">用戶不會因為你需要，就去完成驗證</span></b><span class="d"><span class="lang-en">Getting more wallet members to verify their identity: give card holders a reason only a neutral wallet can offer, and make saying yes cheaper for everyone else.</span><span class="lang-zh">讓更多錢包會員完成身分驗證：給有信用卡的人一個只有中立錢包給得了的理由，再讓其他人更容易答應。</span></span><span class="cta"><span class="lang-en">Read</span><span class="lang-zh">閱讀</span> →</span></a></div></section>
+</article></div>
+<footer id="contact"><span>© 2026 Tim Ho</span><span class="flinks"><a href="https://www.linkedin.com/in/weitim/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/waitinghir" target="_blank" rel="noopener">GitHub</a><a href="mailto:waitinghir@gmail.com">Email</a></span></footer>
+</div>
+</body>
+</html>

@@ -179,3 +179,53 @@ footer { color: var(--mid); font-size: 14px; padding-block: 24px 64px; display: 
 footer a:hover { color: var(--blue); }
 .flinks { display: flex; gap: 16px; flex-wrap: wrap; }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+/* Product cases: home list, and the diagrams inside case pages (neutral wireframes, no brands) */
+.lead { color: var(--mid); margin: -8px 0 24px; max-width: 60ch; }
+.cases { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 980px) { .cases { grid-template-columns: 1fr; } }
+.case { display: flex; flex-direction: column; gap: 10px; border: 1.5px solid var(--line); border-radius: 28px; padding: 24px; transition: border-color .2s, transform .2s; }
+.case:hover { border-color: var(--ink); transform: translateY(-3px); }
+.case .k { font-size: 13px; font-weight: 700; color: var(--blue); }
+.case b { font-family: var(--d); font-weight: 700; font-size: 21px; line-height: 1.2; letter-spacing: -.02em; }
+[data-lang="zh"] .case b { font-family: "Noto Sans TC", sans-serif; font-weight: 900; }
+.case .d { color: var(--mid); font-size: 15px; line-height: 1.6; flex: 1; }
+.case .cta { font-weight: 700; align-self: flex-start; border-bottom: 2px solid currentColor; }
+.more-cases { margin-top: 64px; }
+.more-cases .cases { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 600px) { .more-cases .cases { grid-template-columns: 1fr; } }
+
+.article-body ul, .article-body ol { margin: 0 0 18px; padding-left: 1.3em; }
+.article-body li { margin-bottom: 8px; }
+.fig { margin: 28px 0 32px; }
+.fig .cap { font-size: 15px; color: var(--mid); margin: 12px 0 0; line-height: 1.6; }
+.article-body .flow { list-style: none; padding: 0; margin: 0; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 22px; counter-reset: s; }
+.flow li { position: relative; background: var(--soft); border-radius: 20px; padding: 16px 18px; margin: 0; counter-increment: s; font-size: 15px; line-height: 1.5; }
+.flow li::before { content: counter(s); display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--ink); color: #fff; font: 700 13px/1 var(--b); margin-bottom: 10px; }
+.flow li:not(:last-child)::after { content: "→"; position: absolute; right: -18px; top: 50%; transform: translateY(-50%); color: var(--mid); font-weight: 700; }
+.flow b { display: block; font-size: 16px; margin-bottom: 4px; }
+.flow span { color: var(--mid); }
+@media (max-width: 700px) { .article-body .flow { grid-auto-flow: row; gap: 18px; } .flow li:not(:last-child)::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -19px; transform: translateX(-50%); } }
+.cmp { display: grid; grid-template-columns: repeat(2, minmax(0, 220px)); gap: 20px; justify-content: start; }
+.mock { display: flex; flex-direction: column; gap: 8px; border: 2px solid var(--ink); border-radius: 24px; padding: 18px 16px; font-size: 14px; }
+.mock small { font-weight: 700; color: var(--mid); font-size: 12px; margin-bottom: 4px; }
+.mock i { font-style: normal; border: 1.5px dashed #b8bdcc; border-radius: 10px; padding: 8px 10px; color: var(--mid); }
+.mock em { font-style: normal; text-align: center; background: var(--ink); color: #fff; border-radius: 999px; padding: 9px; font-weight: 700; margin-top: 6px; }
+.eq { font-family: var(--d); font-weight: 700; font-size: clamp(19px, 2.4vw, 24px); line-height: 1.35; letter-spacing: -.02em; background: var(--soft); border-radius: 20px; padding: 20px 22px; margin: 0; }
+[data-lang="zh"] .eq { font-family: "Noto Sans TC", sans-serif; font-weight: 900; }
+.eq b { color: var(--coral); }
+.tiers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 700px) { .tiers { grid-template-columns: 1fr; } }
+.tier { background: var(--soft); border-radius: 20px; padding: 16px 18px; font-size: 15px; line-height: 1.5; display: flex; flex-direction: column; gap: 4px; }
+.tier small { font-weight: 700; font-size: 12px; color: var(--mid); letter-spacing: .04em; text-transform: uppercase; }
+.tier b { font-size: 16px; }
+.tier span { color: var(--mid); }
+.tier.star { grid-column: 1 / -1; background: var(--ink); color: #fff; }
+.tier.star small, .tier.star span { color: #c9cde0; }
+.tier.guard { box-shadow: inset 0 0 0 2px var(--mint); }
+.fig table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+.fig th, .fig td { text-align: left; padding: 12px 10px; border-top: 1px solid var(--line); vertical-align: top; }
+.fig th { border-top: 0; font-size: 13px; color: var(--mid); }
+.fig td:first-child { font-weight: 700; width: 42%; }
+.more-cases .h2 { font-size: clamp(24px, 3vw, 32px); margin-bottom: 18px; }
+.cmp { align-items: start; }

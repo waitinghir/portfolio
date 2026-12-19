@@ -23,6 +23,7 @@ JP_DESC = {'en': 'A 1v1 Japanese vocabulary game I built solo with AI. Four writ
 JP_ORDER = ['jpquiz-v1', 'jpquiz-v4', 'jpquiz-v5', 'jpquiz-v6']
 JP_BADGE = {'jpquiz-v4': {'en': 'Start here', 'zh': '從這篇開始'}, 'jpquiz-v6': {'en': 'In progress', 'zh': '持續更新'}}
 DECK = ['jobmonitor', 'cny', 'flight', 'i18n']
+CASES = ['case-bnpl', 'case-wallet', 'case-avod']
 DECK_VIS = {}  # optional per-card visual (HTML); empty = text-only cards
 EMAIL = 'waitinghir@gmail.com'
 BASE = 'https://waitinghir.github.io/portfolio/'
@@ -49,6 +50,8 @@ def T(en, zh):
 
 def page_dir(aid):
     a = site['articles'][aid]
+    if a.get('dir'):
+        return a['dir'].replace('/', os.sep)
     return os.path.join('projects', a['project'], a['slug']) if a['slug'] else os.path.join('projects', a['project'])
 
 
@@ -122,6 +125,7 @@ def layout(d, title, desc, crumbs, main):
   <a class="seal" href="{pre}" aria-label="Home">ティ<br>ム</a>
   <a class="brand" href="{pre}">Tim<b>.</b></a>
   <a class="n" href="{pre}#work">{T("Work", "作品")}</a>
+  <a class="n" href="{pre}#cases">{T("Cases", "案例")}</a>
   <a class="n" href="{pre}#about">{T("About", "關於")}</a>
   <button class="lang" id="lang-toggle" type="button"><span class="lang-en">中文</span><span class="lang-zh">EN</span></button>
 </header>
@@ -145,6 +149,17 @@ def arts_list(d):
     out = []
     for v in site['jpquiz']['versions']:
         out.append(f'<a href="{rel(d, page_dir(v["id"]))}"><span><span class="v">{esc(v["tag"])}</span><span class="t">{bi(v["title"])}</span></span><span class="go" aria-hidden="true">→</span></a>')
+    return ''.join(out)
+
+
+def cases_list(d, skip=None):
+    out = []
+    for aid in CASES:
+        if aid == skip:
+            continue
+        a = site['articles'][aid]
+        out.append(f'<a class="case" href="{rel(d, page_dir(aid))}"><span class="k">{esc(a["category"].split("—", 1)[-1].strip())}</span>'
+                   f'<b>{bi(a["title"])}</b><span class="d">{bi(a["desc"])}</span><span class="cta">{T("Read", "閱讀")} →</span></a>')
     return ''.join(out)
 
 
@@ -180,6 +195,11 @@ def build_home():
       <a class="more" href="projects/{JP}/">{T("Project page, with the data", "專案頁與數據")} →</a>
       <div class="arts">{arts_list(d)}</div></div>
   </article>
+</div></section>
+<section class="sec" id="cases">{vlab("事例", "CASES")}<div>
+  <h2 class="h2">{T("Product cases", "產品案例")}</h2>
+  <p class="lead">{T("How I take apart a product problem I was handed, with no internal data. The reasoning, not results.", "沒有內部數據時，我怎麼拆解一個產品問題。重點是推理，不是成果。")}</p>
+  <div class="cases">{cases_list(d)}</div>
 </div></section>
 <section class="sec">{vlab("記録", "NOTES")}<div>
   <h2 class="h2">{T("More projects", "其他專案")}</h2>
@@ -285,8 +305,11 @@ def build_article(aid):
             nx = JP_ORDER[i + 1]
             parts.append(f'<a class="to-next" href="{rel(d, page_dir(nx))}"><small>{T("Next", "下一篇")}</small>{bi(site["articles"][nx]["title"])}</a>')
         nav = f'<nav class="next" aria-label="More articles">{"".join(parts)}</nav>'
+    if aid in CASES:
+        nav = f'<section class="more-cases"><h2 class="h2">{T("Other product cases", "其他產品案例")}</h2><div class="cases">{cases_list(d, aid)}</div></section>'
     body = transform(open(os.path.join(SRC, 'content', f'{aid}.html'), encoding='utf-8').read(), d)
-    main = f'''<div class="art">{vlab("記事", "ARTICLE")}<article>
+    lab = vlab("事例", "CASE") if aid in CASES else vlab("記事", "ARTICLE")
+    main = f'''<div class="art">{lab}<article>
   <div class="ahead"><div class="meta">{meta}</div><h1 class="disp">{bi(a["title"])}</h1>{head_links(a["links"])}</div>
   <div class="article-body">
 {body}
@@ -294,7 +317,7 @@ def build_article(aid):
   {nav}
 </article></div>'''
     title = f'{a["title"]["en"]} — Tim Ho'
-    desc = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', body.split('</p>', 2)[1] if body.count('</p>') > 1 else body))[:200].strip()
+    desc = a['desc']['en'] if a.get('desc') else re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', body.split('</p>', 2)[1] if body.count('</p>') > 1 else body))[:200].strip()
     return write(d, layout(d, title, desc, crumbs, main))
 
 

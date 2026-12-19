@@ -141,6 +141,63 @@
     "zh": "閱讀 8 分鐘"
    },
    "links": []
+  },
+  "case-bnpl": {
+   "project": "cases",
+   "slug": null,
+   "dir": "cases/find-where-users-stop",
+   "category": "Product case — Fintech · Checkout",
+   "title": {
+    "en": "Before Adding Features, Find Where Users Stop",
+    "zh": "加功能之前，先找出用戶卡在哪裡"
+   },
+   "read": {
+    "en": "4 min read",
+    "zh": "閱讀 4 分鐘"
+   },
+   "links": [],
+   "desc": {
+    "en": "A pay-later service that is easy, fast and free, yet shoppers still pick something else. \"Not choosing us\" turned out to be three problems that need opposite fixes.",
+    "zh": "一個簡單、快速又免費的先買後付服務，為什麼結帳時大家還是選別的？「不選我們」其實是三個問題，需要三種相反的解法。"
+   }
+  },
+  "case-wallet": {
+   "project": "cases",
+   "slug": null,
+   "dir": "cases/worth-it-for-users",
+   "category": "Product case — Fintech · Identity verification",
+   "title": {
+    "en": "Users Won't Verify Just Because You Need Them To",
+    "zh": "用戶不會因為你需要，就去完成驗證"
+   },
+   "read": {
+    "en": "4 min read",
+    "zh": "閱讀 4 分鐘"
+   },
+   "links": [],
+   "desc": {
+    "en": "Getting more wallet members to verify their identity: give card holders a reason only a neutral wallet can offer, and make saying yes cheaper for everyone else.",
+    "zh": "讓更多錢包會員完成身分驗證：給有信用卡的人一個只有中立錢包給得了的理由，再讓其他人更容易答應。"
+   }
+  },
+  "case-avod": {
+   "project": "cases",
+   "slug": null,
+   "dir": "cases/protect-the-show",
+   "category": "Product case — Streaming · Ad-supported MVP",
+   "title": {
+    "en": "An Ad Tier Whose First Job Is Not Ads",
+    "zh": "廣告方案的第一個任務，不是廣告收入"
+   },
+   "read": {
+    "en": "4 min read",
+    "zh": "閱讀 4 分鐘"
+   },
+   "links": [],
+   "desc": {
+    "en": "Launching a free, ad-supported tier in a new market: what the MVP must prove, what it must not break, and how to measure it without inventing targets.",
+    "zh": "在新市場推出免費含廣告方案：MVP 必須證明什麼、不能弄壞什麼，以及在不編造目標值的情況下怎麼衡量。"
+   }
   }
  },
  "cards": [

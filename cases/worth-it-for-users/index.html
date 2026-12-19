@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Users Won&#x27;t Verify Just Because You Need Them To — Tim Ho</title>
+<meta name="description" content="Getting more wallet members to verify their identity: give card holders a reason only a neutral wallet can offer, and make saying yes cheaper for everyone else.">
+<meta property="og:title" content="Users Won&#x27;t Verify Just Because You Need Them To — Tim Ho">
+<meta property="og:description" content="Getting more wallet members to verify their identity: give card holders a reason only a neutral wallet can offer, and make saying yes cheaper for everyone else.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://waitinghir.github.io/portfolio/cases/worth-it-for-users/">
+<meta property="og:site_name" content="Tim Ho">
+<meta property="og:image" content="https://waitinghir.github.io/portfolio/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tim Ho: Product and growth, built with AI.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&family=Shippori+Mincho+B1:wght@700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js"></script>
+</head>
+<body>
+<div class="w">
+<header class="top">
+  <a class="seal" href="../../" aria-label="Home">ティ<br>ム</a>
+  <a class="brand" href="../../">Tim<b>.</b></a>
+  <a class="n" href="../../#work"><span class="lang-en">Work</span><span class="lang-zh">作品</span></a>
+  <a class="n" href="../../#cases"><span class="lang-en">Cases</span><span class="lang-zh">案例</span></a>
+  <a class="n" href="../../#about"><span class="lang-en">About</span><span class="lang-zh">關於</span></a>
+  <button class="lang" id="lang-toggle" type="button"><span class="lang-en">中文</span><span class="lang-zh">EN</span></button>
+</header>
+<nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../"><span class="lang-en">Home</span><span class="lang-zh">首頁</span></a></li><li><span aria-current="page"><span class="lang-en">Users Won&#x27;t Verify Just Because You Need Them To</span><span class="lang-zh">用戶不會因為你需要，就去完成驗證</span></span></li></ol></nav>
+<div class="art"><div class="vlab" aria-hidden="true">事例<small>CASE</small></div><article>
+  <div class="ahead"><div class="meta"><span class="ver">Fintech · Identity verification</span><span><span class="lang-en">4 min read</span><span class="lang-zh">閱讀 4 分鐘</span></span></div><h1 class="disp"><span class="lang-en">Users Won&#x27;t Verify Just Because You Need Them To</span><span class="lang-zh">用戶不會因為你需要，就去完成驗證</span></h1></div>
+  <div class="article-body">
+<span class="lang-en">
+<p class="note"><em>A product case, not a shipped project. I worked from public information and my own walkthroughs of the app, with no internal data, so this is about the reasoning, not results.</em></p>
+<h2>The question</h2>
+<p>A mobile wallet in Taiwan needed more members to verify their identity. Unlike payment apps where you just link a card, almost every feature here requires identity verification first. Verified members also matter to the business, because they can be offered more financial services.</p>
+<p>But nobody verifies because the company wants them to. People change what they use only when one thing is true:</p>
+<div class="fig"><p class="eq">value of the new product <b>&gt;</b> value of what they use now <b>+</b> the cost of switching</p><p class="cap">Two levers follow from this: make the new value bigger, or make switching cheaper.</p></div>
+<h2>Who to pull which lever for</h2>
+<p>Most adults in Taiwan already hold a credit card, and a card linked to another payment app does the job without any verification. So I split existing app users in two:</p>
+<ul>
+<li><strong>Card holders</strong> are the largest group, and a card replaces most of what the wallet does. Making verification easier won't move them. They need a reason that only this product gives. This was the main goal.</li>
+<li><strong>Users without a card</strong> already want electronic payments but get stuck in the process. For them, lower the cost. This was the second goal.</li>
+</ul>
+<p>People who haven't installed the app were out of scope: they first need a reason to download it, which is a different problem.</p>
+<h2>A reason only a neutral wallet can give</h2>
+<p>Most people carry several cards and never know which one pays back the most at a given shop. A bank can't solve that, because it will never tell you to use another bank's card. A wallet that holds all your cards can. So the first idea is a payment advisor: after you link your cards, it checks each purchase and suggests the method with the best reward.</p>
+<div class="fig"><ol class="flow">
+<li><b>Scan to pay</b><span>The usual payment screen.</span></li>
+<li><b>Suggestion</b><span>"This purchase earns more on another of your cards. Switch?"</span></li>
+<li><b>Result</b><span>"You earned 10 more on this one." Option to stop asking.</span></li>
+</ol><p class="cap">Neutral wireframe of the advisor at checkout.</p></div>
+<p>The second idea uses transfers. Let someone receive money right after installing, before verifying, the way a marketplace holds payment until the buyer confirms. To withdraw it, they verify. A friend sending you money is a stronger nudge than any reminder the company could send.</p>
+<h2>Making it cheaper to say yes</h2>
+<p>Many people who would verify just can't at that moment. Two situations stood out:</p>
+<ul>
+<li><strong>No time:</strong> ask while they are waiting anyway, for example in a restaurant queue, with a discount on the first payment.</li>
+<li><strong>No ID on hand:</strong> bring them back when they are likely home, in the evening. That only works if they allowed notifications, so the app should let people browse before forcing verification.</li>
+</ul>
+<p>For people who started but didn't finish, keep their progress so they don't start over.</p>
+<p>Discounts work in the short term, but a competitor can match any discount, and they cost margin. I'd use them to multiply the changes above, not as the reason to verify.</p>
+<h2>When verification goes wrong</h2>
+<p>Every failure needs a state, a message and a next step. One rule mattered most: never show a system error as the user's failure.</p>
+<div class="fig"><table>
+<tr><th>Situation</th><th>What the user sees</th></tr>
+<tr><td>Same identity already on another account</td><td>Recover the original account, or contact support</td></tr>
+<tr><td>Photo unreadable</td><td>Retake it, with tips: whole card in frame, no glare</td></tr>
+<tr><td>Verification service times out</td><td>"Still processing. You can leave; we'll notify you." Never "failed"</td></tr>
+</table><p class="cap">Support staff also need a back office to look up a member's status, the reason for a failure, and to request documents.</p></div>
+<h2>The principle</h2>
+<p>Users won't do something just because you need them to. Ask what makes it worth it for them, then lower the cost of saying yes.</p>
+</span>
+<span class="lang-zh">
+<p class="note"><em>這是一個產品案例，不是上線的專案。我只用公開資訊和自己實際使用 App 的流程，沒有內部數據，所以重點是推理過程，不是成果。</em></p>
+<h2>問題</h2>
+<p>台灣一個電子支付錢包，需要更多會員完成身分驗證（KYC）。它不像綁卡就能用的支付 App，幾乎所有功能都要先完成驗證。驗證過的會員對公司也重要，因為可以提供他們更多金融服務。</p>
+<p>但沒有人會因為公司希望他驗證，就去驗證。用戶只有在一件事成立時，才會改變選擇：</p>
+<div class="fig"><p class="eq">新產品的價值 <b>&gt;</b> 現在用的產品的價值 <b>＋</b> 轉移成本</p><p class="cap">由此有兩個槓桿：把新價值做大，或把轉移成本降低。</p></div>
+<h2>對誰拉哪個槓桿</h2>
+<p>台灣大部分成年人已經有信用卡，而綁在其他支付 App 的信用卡，不用驗證就能用。所以我把現有用戶分成兩群：</p>
+<ul>
+<li><strong>有信用卡的人</strong>是最大的一群，而信用卡幾乎能取代錢包做的事。讓驗證變簡單打動不了他們，他們需要一個只有這個產品給得了的理由。這是主目標。</li>
+<li><strong>沒有信用卡的人</strong>本來就想用電子支付，但卡在流程裡。對他們，要降低成本。這是次目標。</li>
+</ul>
+<p>還沒安裝 App 的人不在範圍內：他們要先有下載的理由，那是另一個問題。</p>
+<h2>只有中立的錢包給得了的理由</h2>
+<p>大部分人有好幾張卡，卻從來不知道在某家店刷哪一張回饋最多。銀行解決不了這件事，因為它不可能叫你去刷別家銀行的卡。但一個綁了你所有卡的錢包可以。所以第一個點子是付款建議：綁卡之後，每筆消費都幫你判斷哪種付款方式回饋最高。</p>
+<div class="fig"><ol class="flow">
+<li><b>掃碼付款</b><span>平常的付款畫面。</span></li>
+<li><b>建議</b><span>「這筆用你的另一張卡回饋更高，要切換嗎？」</span></li>
+<li><b>結果</b><span>「這筆幫你多賺了 10 元。」可以選擇不再詢問。</span></li>
+</ol><p class="cap">付款建議在結帳時的中性線框圖。</p></div>
+<p>第二個點子用轉帳。讓人安裝後還沒驗證就能先收款，就像電商平台先代收款項、買家確認收貨後才撥給賣家。要提領這筆錢，就得驗證。朋友轉錢給你，比公司發的任何提醒都更有推力。</p>
+<h2>讓答應變得更容易</h2>
+<p>很多願意驗證的人，只是當下做不到。有兩種情境特別明顯：</p>
+<ul>
+<li><strong>沒時間：</strong>趁他們本來就在等的時候問，例如餐廳候位時，搭配首次付款折扣。</li>
+<li><strong>證件不在身上：</strong>在他們比較可能在家的晚上提醒。這要先有推播權限，所以 App 應該讓人先瀏覽，不要一開始就強迫驗證。</li>
+</ul>
+<p>對已經開始但沒做完的人，保留進度，不要讓他們從頭再來。</p>
+<p>優惠短期有效，但競品也能給一樣的優惠，而且會吃掉毛利。我會用優惠來放大上面這些改變，而不是把它當成驗證的理由。</p>
+<h2>驗證出錯的時候</h2>
+<p>每一種失敗都要有狀態、提示和下一步。最重要的一條：絕對不要把系統錯誤顯示成用戶失敗。</p>
+<div class="fig"><table>
+<tr><th>情境</th><th>用戶看到的</th></tr>
+<tr><td>同一個身分已經綁在另一個帳號</td><td>找回原帳號，或聯絡客服</td></tr>
+<tr><td>照片辨識不清楚</td><td>重新拍攝，附提示：證件完整入鏡、沒有反光</td></tr>
+<tr><td>驗證服務逾時</td><td>「處理中，你可以先離開，完成後會通知你。」絕不顯示「失敗」</td></tr>
+</table><p class="cap">客服也需要一個後台，能查會員的驗證狀態、失敗原因，並要求補件。</p></div>
+<h2>原則</h2>
+<p>用戶不會因為你需要，就去做一件事。先問這件事對他們值不值得，再降低答應的成本。</p>
+</span>
+
+  </div>
+  <section class="more-cases"><h2 class="h2"><span class="lang-en">Other product cases</span><span class="lang-zh">其他產品案例</span></h2><div class="cases"><a class="case" href="../find-where-users-stop/"><span class="k">Fintech · Checkout</span><b><span class="lang-en">Before Adding Features, Find Where Users Stop</span><span class="lang-zh">加功能之前，先找出用戶卡在哪裡</span></b><span class="d"><span class="lang-en">A pay-later service that is easy, fast and free, yet shoppers still pick something else. &quot;Not choosing us&quot; turned out to be three problems that need opposite fixes.</span><span class="lang-zh">一個簡單、快速又免費的先買後付服務，為什麼結帳時大家還是選別的？「不選我們」其實是三個問題，需要三種相反的解法。</span></span><span class="cta"><span class="lang-en">Read</span><span class="lang-zh">閱讀</span> →</span></a><a class="case" href="../protect-the-show/"><span class="k">Streaming · Ad-supported MVP</span><b><span class="lang-en">An Ad Tier Whose First Job Is Not Ads</span><span class="lang-zh">廣告方案的第一個任務，不是廣告收入</span></b><span class="d"><span class="lang-en">Launching a free, ad-supported tier in a new market: what the MVP must prove, what it must not break, and how to measure it without inventing targets.</span><span class="lang-zh">在新市場推出免費含廣告方案：MVP 必須證明什麼、不能弄壞什麼，以及在不編造目標值的情況下怎麼衡量。</span></span><span class="cta"><span class="lang-en">Read</span><span class="lang-zh">閱讀</span> →</span></a></div></section>
+</article></div>
+<footer id="contact"><span>© 2026 Tim Ho</span><span class="flinks"><a href="https://www.linkedin.com/in/weitim/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/waitinghir" target="_blank" rel="noopener">GitHub</a><a href="mailto:waitinghir@gmail.com">Email</a></span></footer>
+</div>
+</body>
+</html>
