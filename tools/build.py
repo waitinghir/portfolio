@@ -22,7 +22,7 @@ JP_DESC = {'en': 'A 1v1 Japanese vocabulary game I built solo with AI. Four writ
            'zh': '一款我一個人和 AI 一起做的 1v1 日文單字對戰遊戲。四篇文章，寫怎麼檢驗 AI 產出的內容、讓它規模化，以及找出新玩家為什麼離開。'}
 JP_ORDER = ['jpquiz-v1', 'jpquiz-v4', 'jpquiz-v5', 'jpquiz-v6']
 JP_BADGE = {'jpquiz-v4': {'en': 'Start here', 'zh': '從這篇開始'}, 'jpquiz-v6': {'en': 'In progress', 'zh': '持續更新'}}
-DECK = ['allcolor', 'jobmonitor', 'cny', 'flight', 'i18n']
+DECK = ['jobmonitor', 'cny', 'flight', 'i18n']
 CASES = ['case-bnpl', 'case-wallet', 'case-avod']
 DECK_VIS = {}  # optional per-card visual (HTML); empty = text-only cards
 EMAIL = 'waitinghir@gmail.com'
@@ -177,6 +177,7 @@ def build_home():
     stats = site['about']['stats']
     chips = ''.join(f'<span><b>{esc(s["value"])}</b>{bi(s["label"])}</span>' for s in stats)
     shots = lambda l: ''.join(f'<img src="images/jpquiz-{n}-{l}.jpg" alt="" loading="lazy">' for n in ('home', 'today', 'result'))
+    ac_shots = ''.join(f'<img src="images/allcolor-{n}.jpg" alt="" loading="lazy">' for n in ('pour', 'bottle', 'shelf'))
     deck = []
     for i, aid in enumerate(DECK):
         a, c = site['articles'][aid], cards[aid]
@@ -202,6 +203,12 @@ def build_home():
       <h3><a href="projects/{JP}/">{bi(JP_NAME)}</a></h3><p>{bi(JP_DESC)}</p>
       <a class="more" href="projects/{JP}/">{T("Project page, with the data", "專案頁與數據")} →</a>
       <div class="arts">{arts_list(d)}</div></div>
+  </article>
+  <article class="feat rev">
+    <a href="{page_dir('allcolor').replace(os.sep, '/')}/" aria-label="all color"><div class="tilt peach">{ac_shots}</div></a>
+    <div><span class="kick">{T("In App Store review · paid", "App Store 審查中 · 付費遊戲")}</span>
+      <h3><a href="{page_dir('allcolor').replace(os.sep, '/')}/">all color</a></h3><p>{bi(cards['allcolor']['desc'])}</p>
+      <a class="more" href="{page_dir('allcolor').replace(os.sep, '/')}/">{T("Read the article", "閱讀文章")} →</a></div>
   </article>
 </div></section>
 <section class="sec">{vlab("記録", "NOTES")}<div>
