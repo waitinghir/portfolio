@@ -198,6 +198,20 @@
     "en": "Launching a free, ad-supported tier in a new market: what the MVP must prove, what it must not break, and how to measure it without inventing targets.",
     "zh": "在新市場推出免費含廣告方案：MVP 必須證明什麼、不能弄壞什麼，以及在不編造目標值的情況下怎麼衡量。"
    }
+  },
+  "allcolor": {
+   "project": "all-color",
+   "slug": null,
+   "category": "Project 06 — Paid game × AI",
+   "title": {
+    "en": "Two Days, One Paid Game",
+    "zh": "兩天，一款付費遊戲"
+   },
+   "read": {
+    "en": "6 min read",
+    "zh": "閱讀 6 分鐘"
+   },
+   "links": []
   }
  },
  "cards": [
@@ -227,6 +241,35 @@
     {
      "en": "App Store",
      "zh": "App Store"
+    }
+   ]
+  },
+  {
+   "id": "allcolor",
+   "title": {
+    "en": "Two Days, One Paid Game",
+    "zh": "兩天，一款付費遊戲"
+   },
+   "subtitle": {
+    "en": "A calm puzzle game, from idea to App Store review",
+    "zh": "一款療癒解謎遊戲，從想法到送審"
+   },
+   "desc": {
+    "en": "A color-pouring puzzle game I took from idea to App Store review in two days, and my first product people pay for: asking AI for its best, and pricing it from both ends.",
+    "zh": "一款倒顏料的解謎遊戲，兩天從想法做到送審，也是我第一個要用戶付錢的產品：怎麼要 AI 拿出最好的，以及從兩端問出價格。"
+   },
+   "tags": [
+    {
+     "en": "AI",
+     "zh": "AI"
+    },
+    {
+     "en": "Pricing",
+     "zh": "定價"
+    },
+    {
+     "en": "iOS",
+     "zh": "iOS"
     }
    ]
   },

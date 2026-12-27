@@ -22,7 +22,7 @@ JP_DESC = {'en': 'A 1v1 Japanese vocabulary game I built solo with AI. Four writ
            'zh': '一款我一個人和 AI 一起做的 1v1 日文單字對戰遊戲。四篇文章，寫怎麼檢驗 AI 產出的內容、讓它規模化，以及找出新玩家為什麼離開。'}
 JP_ORDER = ['jpquiz-v1', 'jpquiz-v4', 'jpquiz-v5', 'jpquiz-v6']
 JP_BADGE = {'jpquiz-v4': {'en': 'Start here', 'zh': '從這篇開始'}, 'jpquiz-v6': {'en': 'In progress', 'zh': '持續更新'}}
-DECK = ['jobmonitor', 'cny', 'flight', 'i18n']
+DECK = ['allcolor', 'jobmonitor', 'cny', 'flight', 'i18n']
 CASES = ['case-bnpl', 'case-wallet', 'case-avod']
 DECK_VIS = {}  # optional per-card visual (HTML); empty = text-only cards
 EMAIL = 'waitinghir@gmail.com'

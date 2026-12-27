@@ -95,7 +95,7 @@ h1, h2, h3 { font-family: var(--d); text-wrap: balance; margin: 0; }
 .cardx:hover .vis img { transform: translateX(-50%) rotate(-3deg) scale(1.04); }
 .vis .q { position: absolute; inset: 22px; font-family: var(--d); font-weight: 700; font-size: 26px; line-height: 1.1; display: flex; align-items: flex-end; }
 .vis .lg { position: absolute; inset: 22px; font-family: var(--mono); font-size: 13px; line-height: 2; }
-.c0 { background: var(--blue); color: #fff; } .c1 { background: var(--sun); color: #2a1d00; } .c2 { background: var(--mint); color: #04261c; } .c3 { background: var(--coral); color: #2b0c05; }
+.c0 { background: var(--blue); color: #fff; } .c1 { background: var(--sun); color: #2a1d00; } .c2 { background: var(--mint); color: #04261c; } .c3 { background: var(--coral); color: #2b0c05; } .c4 { background: #f6c6d8; color: #3a0f22; }
 
 /* About */
 .about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); gap: 40px; }
