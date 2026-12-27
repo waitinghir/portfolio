@@ -177,6 +177,7 @@ def build_home():
     stats = site['about']['stats']
     chips = ''.join(f'<span><b>{esc(s["value"])}</b>{bi(s["label"])}</span>' for s in stats)
     shots = lambda l: ''.join(f'<img src="images/jpquiz-{n}-{l}.jpg" alt="" loading="lazy">' for n in ('home', 'today', 'result'))
+    ac_shots = ''.join(f'<img src="images/allcolor-{n}.jpg" alt="" loading="lazy">' for n in ('pour', 'bottle', 'shelf'))
     deck = []
     for i, aid in enumerate(DECK):
         a, c = site['articles'][aid], cards[aid]
@@ -202,6 +203,12 @@ def build_home():
       <h3><a href="projects/{JP}/">{bi(JP_NAME)}</a></h3><p>{bi(JP_DESC)}</p>
       <a class="more" href="projects/{JP}/">{T("Project page, with the data", "專案頁與數據")} →</a>
       <div class="arts">{arts_list(d)}</div></div>
+  </article>
+  <article class="feat rev">
+    <a href="{page_dir('allcolor').replace(os.sep, '/')}/" aria-label="all color"><div class="tilt peach">{ac_shots}</div></a>
+    <div><span class="kick">{T("In App Store review · paid", "App Store 審查中 · 付費遊戲")}</span>
+      <h3><a href="{page_dir('allcolor').replace(os.sep, '/')}/">all color</a></h3><p>{bi(cards['allcolor']['desc'])}</p>
+      <a class="more" href="{page_dir('allcolor').replace(os.sep, '/')}/">{T("Read the article", "閱讀文章")} →</a></div>
   </article>
 </div></section>
 <section class="sec">{vlab("記録", "NOTES")}<div>
